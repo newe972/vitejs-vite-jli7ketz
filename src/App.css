@@ -1,0 +1,52 @@
+.app {
+  max-width: 520px;
+  margin: 40px auto;
+  font-family: system-ui, sans-serif;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.name {
+  flex: 1;
+}
+
+.stars {
+  color: #e6a100;
+  letter-spacing: 2px;
+}
+
+.error {
+  color: #b00020;
+  font-weight: 600;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.danger {
+  color: #b00020;
+}
+
+.form input {
+  flex: 1;
+  padding: 6px;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
