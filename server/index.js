@@ -3,6 +3,7 @@ import express from 'express';
 import { applyOp, OpError } from '../src/core/ops.js';
 
 const app = express();
+app.use(express.json());
 
 // État de l'application, en mémoire : il revient à l'état initial à chaque redémarrage.
 const state = {

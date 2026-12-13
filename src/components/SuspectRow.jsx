@@ -13,10 +13,10 @@ export default function SuspectRow({ suspect, dispatch }) {
     <li className="row">
       <span className="name">{suspect.name}</span>
       <Stars count={suspect.stars} />
-      <button onClick={handleRemoveStar} disabled={false}>
+      <button onClick={handleRemoveStar} disabled={suspect.stars <= 0}>
         −1 ★
       </button>
-      <button onClick={handleAddStar} disabled={false}>
+      <button onClick={handleAddStar} disabled={suspect.stars >= 5}>
         +1 ★
       </button>
       <button className="danger" onClick={handleRemove}>
@@ -25,3 +25,4 @@ export default function SuspectRow({ suspect, dispatch }) {
     </li>
   );
 }
+
